@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Art Photo & Video Gallery</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+
+<style>
+
+body{
+    background-color: yellow;
+    font-family: "Times New Roman";
+    margin:0;
+    padding:20px;
+}
+
+h4{
+    text-align:left;
+    color:black;
+}
+
+hr{
+    height:1px;
+    background-color:black;
+    border:none;
+    margin:15px 0;
+}
+
+.photo-gallery{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:3px;
+    max-width:500px;
+    margin:auto;
+}
+
+.photo-gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border:1px solid black;  
+    border-radius:5px;
+}
+.video-gallery {
+    display: flex;
+    justify-content: center; 
+    gap: 10px; 
+    flex-wrap: wrap; 
+    margin-top: 20px;
+}
+
+.video-gallery iframe {
+    width: 200px;
+    height: 120px; 
+    border: 2px solid darkred;
+    border-radius: 5px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h4>MY ART GALLERY</h4>
+<hr>
+
+<div class="photo-gallery">
+<img src="img/art1.png" alt="my art 1">
+<img src="img/art2.png" alt="my art 2">
+<img src="img/art3.png" alt="my art 3">
+<img src="img/art4.png" alt="my art 4">
+<img src="img/art5.png" alt="my art 5">
+<img src="img/art6.png" alt="my art 6">
+</div>
+
+<h4>VIDEO ART LEARN</h4>
+<hr>
+
+<div class="video-gallery">
+
+<iframe src="https://www.youtube.com/embed/IQ-BwWrsNkY" title="My Video" allowfullscreen></iframe>
+
+
+<iframe src="https://www.youtube.com/embed/tII4gB54F10" 
+        title="My Video" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/2VRjhG-AhxM" title="My Video" allowfullscreen></iframe>
+
+</div>
+
+</body>
+</html>
